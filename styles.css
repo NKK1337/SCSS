@@ -1,0 +1,109 @@
+* {
+  margin: 0;
+  padding: 0;
+  list-style-type: none;
+  box-sizing: border-box;
+  text-decoration: none;
+}
+
+.container {
+  display: flex;
+  justify-content: space-around;
+  background-color: orangered;
+  height: 58px;
+}
+.container .logo0 .Phone {
+  width: 20px;
+  height: 20px;
+}
+.container .logo0 b {
+  color: white;
+}
+.container .logo0 {
+  justify-content: center;
+  align-content: center;
+}
+.container .logo1 .burger,
+.container .logo1 .zoomer {
+  display: none;
+}
+.container nav {
+  display: flex;
+  align-items: center;
+}
+.container nav ul {
+  display: flex;
+  font-size: 15px;
+  gap: 15px;
+}
+.container nav ul a {
+  color: white;
+}
+.container nav .serchbox .serch,
+.container nav .serchbox .cart {
+  display: none;
+}
+.container nav .box1 {
+  display: flex;
+  border: 1px solid white;
+  background-color: white;
+  margin-left: 15px;
+  border-radius: 6px;
+  width: 48px;
+  height: 38px;
+  align-items: center;
+  justify-content: center;
+}
+.container nav .box1 .Flag {
+  width: 28px;
+  height: 18px;
+  cursor: pointer;
+}
+
+@media (max-width: 1023px) {
+  .container {
+    background-color: lightgray;
+    justify-content: space-between;
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+  .container .logo0 {
+    display: none;
+  }
+  .container .logo1 {
+    display: flex;
+    align-items: center;
+  }
+  .container .logo1 .burger {
+    margin-right: 10px;
+    display: block;
+    width: 25px;
+    height: 25px;
+    cursor: pointer;
+  }
+  .container .logo1 .zoomer {
+    display: block;
+    width: 107px;
+    height: 28px;
+  }
+  .container nav ul {
+    display: none;
+  }
+  .container nav .serchbox {
+    display: flex;
+  }
+  .container nav .serchbox .serch,
+  .container nav .serchbox .cart {
+    display: block;
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+  }
+  .container nav .serchbox .cart {
+    margin-left: 20px;
+  }
+  .container nav .box1 {
+    border-color: gray;
+    background-color: lightgray;
+  }
+}/*# sourceMappingURL=styles.css.map */
